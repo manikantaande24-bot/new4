@@ -1,0 +1,3478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ram Weds Sita</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    background: #FBF7F0;
+    color: #35151F;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+}
+
+:root {
+    --cream: #FBF7F0;
+    --cream-dark: #E9D7C8;
+    --brown: #35151F;
+    --brown-light: #6B4650;
+    --gold: #B8893C;
+    --gold-light: #E0B85C;
+    --white: #FFFDFC;
+}
+
+
+/* =========================================================
+   SECTION COMMON STYLES
+========================================================= */
+
+.section {
+    position: relative;
+    padding: 100px 20px;
+    overflow: hidden;
+}
+
+.section-inner {
+    width: min(1100px, 100%);
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 500;
+    line-height: 1;
+    color: var(--brown);
+}
+
+.section-heading p {
+    max-width: 600px;
+    margin: 18px auto 0;
+    font-size: 19px;
+    color: var(--brown-light);
+    line-height: 1.6;
+}
+
+.gold-line {
+    width: 70px;
+    height: 1px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+
+/* =========================================================
+   SECTION 1 - EXISTING PARALLAX HERO
+========================================================= */
+
+.parallax {
+    position: relative;
+    width: min(100vw, 56.25vh);
+    aspect-ratio: 9 / 16;
+    height: auto;
+    min-height: 0;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.sky {
+    position: fixed;
+    inset: 0;
+    background: url("assets/skybg.png") center center/cover no-repeat;
+    z-index: -10;
+}
+
+.parallax-layer {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.temple {
+    z-index: 2;
+}
+
+.temple img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 42%;
+    max-width: 520px;
+    object-fit: contain;
+}
+
+.couple {
+    z-index: 3;
+}
+
+.couple img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 46%;
+    max-width: 520px;
+    object-fit: contain;
+}
+
+.trees {
+    z-index: 5;
+    left: 0;
+    transform: none;
+}
+
+.trees img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.title {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    text-align: center;
+    color: white;
+    text-shadow: 0 4px 12px rgba(0,0,0,.35);
+    width: 100%;
+}
+
+.title h1 {
+    font-size: 70px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.title p {
+    margin-top: 8px;
+    font-size: 20px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+.content {
+    position: absolute;
+    top: 150vh;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+
+.parallax-layer,
+.title {
+    will-change: transform;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+}
+
+
+/* =========================================================
+   SECTION 2 - BRIDE & GROOM
+========================================================= */
+
+#couple-section {
+    background:
+        radial-gradient(circle at 12% 12%, rgba(184,137,60,.10), transparent 26%),
+        radial-gradient(circle at 88% 82%, rgba(122,35,54,.08), transparent 28%),
+        #FBF7F0;
+    position: relative;
+}
+
+#couple-section::before,
+#couple-section::after {
+    content: "❧";
+    position: absolute;
+    color: rgba(177,138,74,.35);
+    font-size: 72px;
+    line-height: 1;
+    pointer-events: none;
+}
+
+#couple-section::before {
+    top: 30px;
+    left: 18px;
+    transform: rotate(-25deg);
+}
+
+#couple-section::after {
+    right: 18px;
+    bottom: 30px;
+    transform: rotate(155deg);
+}
+
+#couple-section .section-inner {
+    max-width: 1120px;
+}
+
+#couple-section .section-heading {
+    margin-bottom: 48px;
+}
+
+#couple-section .section-label {
+    display: none;
+}
+
+#couple-section .section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 62px);
+    font-weight: 500;
+    line-height: .95;
+    color: var(--brown);
+}
+
+#couple-section .section-heading h2::after {
+    content: "";
+    display: block;
+    width: 95px;
+    height: 1px;
+    background: var(--gold);
+    margin: 22px auto 0;
+}
+
+#couple-section .gold-line {
+    display: none;
+}
+
+#couple-section .section-heading p {
+    max-width: 650px;
+    margin-top: 22px;
+    font-size: clamp(18px, 2vw, 21px);
+    line-height: 1.55;
+    color: var(--brown);
+}
+
+.couple-divider {
+    width: min(430px, 75%);
+    margin: 0 auto 55px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--gold);
+}
+
+.couple-divider::before,
+.couple-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(177,138,74,.65);
+}
+
+.couple-divider span {
+    font-size: 23px;
+    line-height: 1;
+}
+
+.couple-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.couple-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(35px, 5vw, 75px);
+}
+
+/* First row: IMAGE LEFT — TEXT RIGHT */
+.couple-row:first-child .couple-photo {
+    order: 1;
+}
+
+.couple-row:first-child .couple-info {
+    order: 2;
+}
+
+/* Second row: TEXT LEFT — IMAGE RIGHT */
+.couple-row.reverse .couple-info {
+    order: 1;
+}
+
+.couple-row.reverse .couple-photo {
+    order: 2;
+}
+
+.couple-photo {
+    position: relative;
+    width: min(100%, 500px);
+    aspect-ratio: 500 / 520;
+    height: auto;
+    margin: auto;
+    padding: 9px;
+    background: rgba(255,253,249,.82);
+    border: 1px solid var(--gold);
+    border-radius: 31% 31% 8px 8px;
+    overflow: hidden;
+}
+
+.couple-photo::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px solid rgba(177,138,74,.75);
+    border-radius: 30% 30% 4px 4px;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.couple-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    border-radius: 29% 29% 3px 3px;
+}
+
+.couple-info {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.couple-info .person-role {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--brown);
+}
+
+.couple-info .person-role::before,
+.couple-info .person-role::after {
+    content: "❧";
+    color: var(--gold);
+    font-size: 18px;
+    margin: 0 13px;
+}
+
+.couple-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(58px, 7vw, 88px);
+    font-style: italic;
+    font-weight: 500;
+    line-height: .95;
+    color: #8A5A18;
+    margin: 12px 0 25px;
+}
+
+.couple-info .info-divider {
+    width: 155px;
+    height: 1px;
+    margin: 0 auto 25px;
+    background: rgba(177,138,74,.75);
+    position: relative;
+}
+
+.couple-info .info-divider::after {
+    content: "✿";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -52%);
+    padding: 0 10px;
+    background: var(--cream);
+    color: var(--gold);
+    font-size: 17px;
+}
+
+.couple-info p {
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.45;
+    color: var(--brown);
+}
+
+.couple-info strong {
+    font-weight: 600;
+}
+
+.and-symbol,
+.parents-row {
+    display: none;
+}
+
+
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    background: #FBF7F0;
+    color: #35151F;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+}
+
+:root {
+    --cream: #FBF7F0;
+    --cream-dark: #E9D7C8;
+    --brown: #35151F;
+    --brown-light: #6B4650;
+    --gold: #B8893C;
+    --gold-light: #E0B85C;
+    --white: #FFFDFC;
+}
+
+
+/* =========================================================
+   SECTION COMMON STYLES
+========================================================= */
+
+.section {
+    position: relative;
+    padding: 100px 20px;
+    overflow: hidden;
+}
+
+.section-inner {
+    width: min(1100px, 100%);
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 500;
+    line-height: 1;
+    color: var(--brown);
+}
+
+.section-heading p {
+    max-width: 600px;
+    margin: 18px auto 0;
+    font-size: 19px;
+    color: var(--brown-light);
+    line-height: 1.6;
+}
+
+.gold-line {
+    width: 70px;
+    height: 1px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+
+/* =========================================================
+   SECTION 1 - PARALLAX HERO (FIXED HEIGHT)
+========================================================= */
+
+.parallax {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.sky {
+    position: fixed;
+    inset: 0;
+    background: url("assets/skybg.png") center center/cover no-repeat;
+    z-index: -10;
+}
+
+.parallax-layer {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.temple {
+    z-index: 2;
+}
+
+.temple img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 42%;
+    max-width: 520px;
+    object-fit: contain;
+}
+
+.couple {
+    z-index: 3;
+}
+
+.couple img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 46%;
+    max-width: 520px;
+    object-fit: contain;
+}
+
+.trees {
+    z-index: 5;
+    left: 0;
+    transform: none;
+}
+
+.trees img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.title {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    text-align: center;
+    color: white;
+    text-shadow: 0 4px 12px rgba(0,0,0,.35);
+    width: 100%;
+}
+
+.title h1 {
+    font-size: 70px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.title p {
+    margin-top: 8px;
+    font-size: 20px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+.content {
+    position: absolute;
+    top: 150vh;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+
+.parallax-layer,
+.title {
+    will-change: transform;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+}
+
+
+/* =========================================================
+   SECTION 2 - BRIDE & GROOM
+========================================================= */
+
+#couple-section {
+    background:
+        radial-gradient(circle at 12% 12%, rgba(184,137,60,.10), transparent 26%),
+        radial-gradient(circle at 88% 82%, rgba(122,35,54,.08), transparent 28%),
+        #FBF7F0;
+    position: relative;
+}
+
+#couple-section::before,
+#couple-section::after {
+    content: "❧";
+    position: absolute;
+    color: rgba(177,138,74,.35);
+    font-size: 72px;
+    line-height: 1;
+    pointer-events: none;
+}
+
+#couple-section::before {
+    top: 30px;
+    left: 18px;
+    transform: rotate(-25deg);
+}
+
+#couple-section::after {
+    right: 18px;
+    bottom: 30px;
+    transform: rotate(155deg);
+}
+
+#couple-section .section-inner {
+    max-width: 1120px;
+}
+
+#couple-section .section-heading {
+    margin-bottom: 48px;
+}
+
+#couple-section .section-label {
+    display: none;
+}
+
+#couple-section .section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 62px);
+    font-weight: 500;
+    line-height: .95;
+    color: var(--brown);
+}
+
+#couple-section .section-heading h2::after {
+    content: "";
+    display: block;
+    width: 95px;
+    height: 1px;
+    background: var(--gold);
+    margin: 22px auto 0;
+}
+
+#couple-section .gold-line {
+    display: none;
+}
+
+#couple-section .section-heading p {
+    max-width: 650px;
+    margin-top: 22px;
+    font-size: clamp(18px, 2vw, 21px);
+    line-height: 1.55;
+    color: var(--brown);
+}
+
+.couple-divider {
+    width: min(430px, 75%);
+    margin: 0 auto 55px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--gold);
+}
+
+.couple-divider::before,
+.couple-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(177,138,74,.65);
+}
+
+.couple-divider span {
+    font-size: 23px;
+    line-height: 1;
+}
+
+.couple-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.couple-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(35px, 5vw, 75px);
+}
+
+/* First row: IMAGE LEFT — TEXT RIGHT */
+.couple-row:first-child .couple-photo {
+    order: 1;
+}
+
+.couple-row:first-child .couple-info {
+    order: 2;
+}
+
+/* Second row: TEXT LEFT — IMAGE RIGHT */
+.couple-row.reverse .couple-info {
+    order: 1;
+}
+
+.couple-row.reverse .couple-photo {
+    order: 2;
+}
+
+.couple-photo {
+    position: relative;
+    width: min(100%, 500px);
+    aspect-ratio: 500 / 520;
+    height: auto;
+    margin: auto;
+    padding: 9px;
+    background: rgba(255,253,249,.82);
+    border: 1px solid var(--gold);
+    border-radius: 31% 31% 8px 8px;
+    overflow: hidden;
+}
+
+.couple-photo::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px solid rgba(177,138,74,.75);
+    border-radius: 30% 30% 4px 4px;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.couple-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    border-radius: 29% 29% 3px 3px;
+}
+
+.couple-info {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.couple-info .person-role {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--brown);
+}
+
+.couple-info .person-role::before,
+.couple-info .person-role::after {
+    content: "❧";
+    color: var(--gold);
+    font-size: 18px;
+    margin: 0 13px;
+}
+
+.couple-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(58px, 7vw, 88px);
+    font-style: italic;
+    font-weight: 500;
+    line-height: .95;
+    color: #8A5A18;
+    margin: 12px 0 25px;
+}
+
+.couple-info .info-divider {
+    width: 155px;
+    height: 1px;
+    margin: 0 auto 25px;
+    background: rgba(177,138,74,.75);
+    position: relative;
+}
+
+.couple-info .info-divider::after {
+    content: "✿";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -52%);
+    padding: 0 10px;
+    background: var(--cream);
+    color: var(--gold);
+    font-size: 17px;
+}
+
+.couple-info p {
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.45;
+    color: var(--brown);
+}
+
+.couple-info strong {
+    font-weight: 600;
+}
+
+.and-symbol,
+.parents-row {
+    display: none;
+}
+
+
+/* =========================================================
+   SECTION 3 - MUHURTHAM (FULL-BLEED FIT COVERAGE)
+========================================================= */
+
+#muhurtham {
+    position: relative;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #241019;
+    color: var(--cream);
+    isolation: isolate;
+}
+
+#muhurtham .section-inner {
+    width: 100%;
+    max-width: none;
+    height: 100vh;
+    min-height: 600px;
+    margin: 0;
+    position: relative;
+}
+
+.muhurtham-stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* BACKGROUND IMAGE - Over-sized bleed prevents solid background exposure */
+.muhurtham-bg {
+    position: absolute;
+    top: -5%;
+    left: -5%;
+    width: 110%;
+    height: 110%;
+    z-index: 1;
+    object-fit: cover;
+    object-position: center center;
+    will-change: transform;
+}
+
+.muhurtham-couple {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    pointer-events: none;
+    will-change: transform, opacity;
+    transform: translate3d(80%, 0, 0);
+    opacity: 0;
+}
+
+.muhurtham-couple img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    display: block;
+}
+
+.muhurtham-pillar {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.muhurtham-pillar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    display: block;
+}
+
+.muhurtham-shade {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+    background: linear-gradient(
+        90deg,
+        rgba(20, 12, 7, .70) 0%,
+        rgba(20, 12, 7, .35) 45%,
+        transparent 70%
+    );
+}
+
+.muhurtham-card {
+    position: absolute;
+    z-index: 6;
+    top: 50%;
+    left: 2%;
+    transform: translateY(-50%);
+    width: 38%;
+    max-width: 320px;
+    margin: 0;
+    padding: 15px 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+.muhurtham-top-line {
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(233,196,107,.8), transparent);
+    margin-bottom: 12px;
+}
+
+.muhurtham-card .small {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(14px, 1.8vw, 22px);
+    line-height: 1.1;
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0,0,0,.5);
+}
+
+.muhurtham-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(34px, 4.5vw, 62px);
+    font-style: italic;
+    font-weight: 500;
+    line-height: .9;
+    color: #e2c073;
+    margin: 4px 0 2px;
+    text-shadow: 0 2px 8px rgba(0,0,0,.6);
+}
+
+.muhurtham-subornament {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(10px, 1.2vw, 14px);
+    letter-spacing: 3px;
+    color: #d8b25d;
+    margin-bottom: 10px;
+}
+
+.save-the-date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(12px, 0.9vw, 11px);
+    letter-spacing: 4px;
+    color: #d8b25d;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+}
+
+.save-the-date::before,
+.save-the-date::after {
+    content: "❖";
+    font-size: 8px;
+}
+
+.date-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 4px 0 10px;
+}
+
+.date-stack .day-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(9px, 1vw, 12px);
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+.date-stack .day-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 600;
+    line-height: 0.95;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0,0,0,.5);
+}
+
+.date-stack .month-year {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(9px, 1.1vw, 13px);
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+.section-divider {
+    width: 70%;
+    height: 1px;
+    background: rgba(216,178,93,.4);
+    margin: 8px 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-divider span {
+    position: absolute;
+    background: transparent;
+    color: #d8b25d;
+    font-size: 8px;
+}
+
+.muhurtham-details {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.detail-item {
+    width: 100%;
+    text-align: center;
+    margin: 2px 0;
+}
+
+.detail-item span {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(7px, 0.8vw, 10px);
+    letter-spacing: 2.5px;
+    color: #d8b25d;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.detail-item strong {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    line-height: 1.1;
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0,0,0,.5);
+    display: block;
+}
+
+.detail-item strong.time-text {
+    font-size: clamp(20px, 2.6vw, 32px);
+    font-weight: 600;
+}
+
+.detail-item strong.venue-text {
+    font-size: clamp(14px, 1.6vw, 20px);
+}
+
+.detail-item strong.city-text {
+    font-size: clamp(15px, 1.8vw, 22px);
+}
+
+.muhurtham-heart-icon {
+    width: 26px;
+    height: 26px;
+    border: 1px solid #d8b25d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    color: #d8b25d;
+    font-size: 11px;
+}
+
+/* Mobile Media Overrides */
+@media(max-width: 768px) {
+    #muhurtham {
+        height: 100vh;
+        min-height: 550px;
+    }
+
+    #muhurtham .section-inner {
+        height: 100%;
+    }
+
+    .muhurtham-bg {
+        top: -10%;
+        left: -10%;
+        width: 120%;
+        height: 120%;
+    }
+
+    .muhurtham-card {
+        width: 44%;
+        left: 1%;
+        padding: 5px;
+    }
+
+    .date-stack .day-number {
+        font-size: clamp(42px, 7vw, 38px);
+        margin-bottom: 12px;
+    }
+
+    .section-divider {
+        margin: 5px 0;
+    }
+
+    .detail-item strong.time-text {
+        font-size: clamp(26px, 4.8vw, 26px);
+    }
+
+    .detail-item strong.venue-text {
+        font-size: clamp(12px, 3.2vw, 15px);
+    }
+
+    .detail-item strong.city-text {
+        font-size: clamp(13px, 3.5vw, 17px);
+    }
+
+    .muhurtham-heart-icon {
+        width: 22px;
+        height: 22px;
+        font-size: 9px;
+        margin-top: 6px;
+    }
+}
+
+
+/* =========================================================
+   SECTION 4 - EVENTS
+========================================================= */
+
+#events {
+    background:
+        radial-gradient(circle at 8% 18%, rgba(184,137,60,.10), transparent 25%),
+        radial-gradient(circle at 92% 80%, rgba(122,35,54,.07), transparent 27%),
+        #FFF9F5;
+}
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: rgba(177,138,74,.4);
+    transform: translateX(-50%);
+}
+
+.event {
+    width: 50%;
+    padding: 20px 50px;
+    position: relative;
+}
+
+.event:nth-child(odd) {
+    text-align: right;
+    left: 0;
+}
+
+.event:nth-child(even) {
+    left: 50%;
+}
+
+.event-dot {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border: 2px solid var(--gold);
+    background: var(--cream);
+    border-radius: 50%;
+    top: 32px;
+}
+
+.event:nth-child(odd) .event-dot {
+    right: -6px;
+}
+
+.event:nth-child(even) .event-dot {
+    left: -6px;
+}
+
+.event-date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+.event h3 {
+    font-size: 34px;
+    font-weight: 500;
+    margin: 6px 0;
+}
+
+.event p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--brown-light);
+}
+
+.event-time {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   SECTION 5 - VENUE — FULL-BLEED PREMIUM DESIGN
+   Uploaded venue image as the visual background.
+========================================================= */
+
+#venue {
+    position: relative;
+    min-height: 760px;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    isolation: isolate;
+    background: #241019;
+    color: #fff9f0;
+}
+
+#venue::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(25, 9, 17, .86) 0%,
+            rgba(35, 12, 20, .72) 35%,
+            rgba(35, 12, 20, .30) 67%,
+            rgba(35, 12, 20, .16) 100%
+        ),
+        url("assets/venueimg.png") center center / cover no-repeat;
+    transform: scale(1.015);
+}
+
+#venue::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 15% 50%, rgba(224,184,92,.14), transparent 30%),
+        linear-gradient(180deg, rgba(20,7,13,.18), transparent 45%, rgba(20,7,13,.38));
+}
+
+#venue .section-inner {
+    width: 100%;
+    max-width: none;
+    min-height: 760px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+#venue .section-heading {
+    display: none;
+}
+
+.venue-grid {
+    width: min(1120px, calc(100% - 60px));
+    min-height: 520px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.venue-info {
+    width: min(520px, 52%);
+    padding: 58px 62px;
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    background: rgba(36, 16, 25, .72);
+    border: 1px solid rgba(224,184,92,.68);
+    box-shadow:
+        0 28px 70px rgba(12, 3, 8, .34),
+        inset 0 1px 0 rgba(255,255,255,.07);
+    backdrop-filter: blur(8px);
+}
+
+.venue-info::before,
+.venue-info::after {
+    content: "";
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border-color: #E0B85C;
+    border-style: solid;
+    pointer-events: none;
+}
+
+.venue-info::before {
+    top: -1px;
+    left: -1px;
+    border-width: 1px 0 0 1px;
+}
+
+.venue-info::after {
+    right: -1px;
+    bottom: -1px;
+    border-width: 0 1px 1px 0;
+}
+
+.venue-info .label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    color: #E0B85C;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.venue-info .label::before,
+.venue-info .label::after {
+    content: "✦";
+    font-size: 7px;
+}
+
+.venue-info h3 {
+    margin: 18px 0 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 64px);
+    font-weight: 500;
+    line-height: 1.02;
+    color: #FFF9F0;
+}
+
+.venue-info p {
+    margin: 0;
+    max-width: 410px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(20px, 2vw, 24px);
+    line-height: 1.5;
+    color: #F0E2D8;
+}
+
+.venue-note {
+    margin-top: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    line-height: 1.7;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+    color: rgba(255,249,240,.72);
+}
+
+.map-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: fit-content;
+    margin-top: 30px;
+    padding: 14px 25px;
+    border: 1px solid #E0B85C;
+    background: #E0B85C;
+    color: #35151F;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    box-shadow: 0 12px 28px rgba(20,5,12,.25);
+    transition: transform .3s ease, background .3s ease, color .3s ease, box-shadow .3s ease;
+}
+
+.map-button::after {
+    content: "↗";
+    font-size: 14px;
+    line-height: 1;
+}
+
+.map-button:hover {
+    transform: translateY(-3px);
+    background: #FFF3D2;
+    color: #35151F;
+    box-shadow: 0 16px 32px rgba(20,5,12,.35);
+}
+
+.map {
+    display: none;
+}
+
+@media(max-width: 768px) {
+    #venue {
+        min-height: 720px;
+    }
+
+    #venue::before {
+        background:
+            linear-gradient(
+                180deg,
+                rgba(25, 9, 17, .38) 0%,
+                rgba(25, 9, 17, .68) 38%,
+                rgba(25, 9, 17, .90) 100%
+            ),
+            url("assets/venueimg.png") center center / cover no-repeat;
+    }
+
+    #venue .section-inner {
+        min-height: 720px;
+        align-items: flex-end;
+        padding: 34px 0;
+    }
+
+    .venue-grid {
+        width: min(100% - 28px, 560px);
+        min-height: auto;
+        margin: 0 auto;
+    }
+
+    .venue-info {
+        width: 100%;
+        padding: 30px 18px 24px;
+        text-align: center;
+        background: transparent;
+    }
+
+    .venue-info .label {
+        justify-content: center;
+        letter-spacing: 3px;
+        font-size: 9px;
+    }
+
+    .venue-info h3 {
+        margin: 15px 0 17px;
+        font-size: clamp(38px, 11vw, 52px);
+        line-height: 1.04;
+    }
+
+    .venue-info p {
+        max-width: 330px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 20px;
+        line-height: 1.45;
+    }
+
+    .venue-note {
+        margin-top: 14px;
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+
+    .map-button {
+        margin-top: 24px;
+        padding: 13px 21px;
+        font-size: 9px;
+        align-self: center;
+    }
+}
+
+
+/* =========================================================
+   SECTION 6 - GALLERY
+========================================================= */
+
+#gallery {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(184,137,60,.08), transparent 35%),
+        #FBF7F0;
+}
+
+.gallery-wrap {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.gallery-track {
+    display: flex;
+    transition: transform .6s cubic-bezier(.22,.61,.36,1);
+}
+
+.gallery-slide {
+    min-width: 100%;
+    padding: 0 10px;
+}
+
+.gallery-slide img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 20px 45px rgba(53,21,31,.16);
+}
+
+.gallery-nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.gallery-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    cursor: pointer;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.gallery-btn:hover {
+    background: var(--gold);
+    color: white;
+}
+
+.gallery-dots {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 18px;
+}
+
+.gallery-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #B99A88;
+    cursor: pointer;
+}
+
+.gallery-dot.active {
+    background: var(--gold);
+}
+
+
+/* =========================================================
+   SECTION 7 - COUNTDOWN — PREMIUM WEDDING DESIGN
+========================================================= */
+
+#countdown {
+    position: relative;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at 15% 15%, rgba(224,184,92,.16), transparent 25%),
+        radial-gradient(circle at 86% 82%, rgba(184,137,60,.12), transparent 28%),
+        linear-gradient(135deg, #241019 0%, #4B1828 52%, #2A101B 100%);
+    color: #FFF9F2;
+    isolation: isolate;
+}
+
+#countdown::before {
+    content: "";
+    position: absolute;
+    width: min(760px, 90vw);
+    height: min(760px, 90vw);
+    border: 1px solid rgba(212,180,119,.14);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+#countdown::after {
+    content: "✦";
+    position: absolute;
+    top: 42px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(212,180,119,.65);
+    font-size: 16px;
+    pointer-events: none;
+}
+
+#countdown .section-inner {
+    position: relative;
+    z-index: 2;
+    width: min(1080px, 100%);
+}
+
+#countdown .section-heading {
+    margin-bottom: 42px;
+}
+
+#countdown .section-label {
+    color: var(--gold-light);
+    letter-spacing: 5px;
+    font-size: 10px;
+}
+
+#countdown .section-heading h2 {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 500;
+    letter-spacing: -.5px;
+}
+
+#countdown .section-heading h2::after {
+    content: "15 · NOVEMBER · 2026";
+    display: block;
+    margin: 22px auto 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: var(--gold-light);
+}
+
+#countdown .gold-line {
+    display: none;
+}
+
+.countdown-box {
+    position: relative;
+    max-width: 960px;
+    margin: auto;
+    padding: 14px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    background: rgba(255,253,249,.045);
+    border: 1px solid rgba(224,184,92,.72);
+    box-shadow:
+        0 28px 70px rgba(20,5,12,.42),
+        inset 0 0 0 1px rgba(255,255,255,.06);
+    background: rgba(38,11,23,.72);
+    backdrop-filter: blur(12px);
+}
+
+.countdown-box::before,
+.countdown-box::after {
+    content: "";
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    border-color: var(--gold-light);
+    border-style: solid;
+    pointer-events: none;
+}
+
+.countdown-box::before {
+    top: -1px;
+    left: -1px;
+    border-width: 1px 0 0 1px;
+}
+
+.countdown-box::after {
+    right: -1px;
+    bottom: -1px;
+    border-width: 0 1px 1px 0;
+}
+
+.counter-item {
+    position: relative;
+    min-height: 165px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px 12px;
+    background: linear-gradient(145deg, rgba(255,248,238,.075), rgba(184,137,60,.045));
+    border: 1px solid rgba(224,184,92,.28);
+    transition: transform .35s ease, border-color .35s ease, background .35s ease;
+}
+
+.counter-item:hover {
+    transform: translateY(-5px);
+    border-color: rgba(212,180,119,.55);
+    background: rgba(255,255,255,.075);
+}
+
+.counter-item::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    background: var(--gold-light);
+}
+
+.counter-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(58px, 8vw, 92px);
+    line-height: .85;
+    font-weight: 500;
+    color: #FFF8EF;
+    letter-spacing: 1px;
+    text-shadow: 0 5px 22px rgba(0,0,0,.28);
+    font-variant-numeric: tabular-nums;
+}
+
+.counter-label {
+    margin-top: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+}
+
+.countdown-message {
+    position: relative;
+    width: fit-content;
+    max-width: 90%;
+    margin: 34px auto 0;
+    padding: 12px 26px;
+    text-align: center;
+    font-size: 21px;
+    font-style: italic;
+    color: #F0E2D8;
+}
+
+.countdown-message::before,
+.countdown-message::after {
+    content: "✦";
+    color: var(--gold-light);
+    font-size: 9px;
+    margin: 0 12px;
+    vertical-align: middle;
+}
+
+@media(max-width: 768px) {
+    #countdown {
+        min-height: 590px;
+        padding: 78px 16px;
+    }
+
+    #countdown::before {
+        width: 520px;
+        height: 520px;
+    }
+
+    #countdown .section-heading {
+        margin-bottom: 30px;
+    }
+
+    #countdown .section-heading h2 {
+        font-size: clamp(38px, 11vw, 52px);
+    }
+
+    #countdown .section-heading h2::after {
+        margin-top: 17px;
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    .countdown-box {
+        padding: 9px;
+        gap: 8px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .counter-item {
+        min-height: 128px;
+        padding: 22px 8px;
+    }
+
+    .counter-number {
+        font-size: clamp(52px, 16vw, 70px);
+    }
+
+    .counter-label {
+        margin-top: 14px;
+        font-size: 8px;
+        letter-spacing: 2.5px;
+    }
+
+    .countdown-message {
+        margin-top: 27px;
+        padding: 8px 12px;
+        font-size: 18px;
+    }
+
+    .countdown-message::before,
+    .countdown-message::after {
+        margin: 0 6px;
+    }
+}
+
+/* =========================================================
+   SECTION 8 - FOOTER
+========================================================= */
+
+footer {
+    background: #241019;
+    color: var(--cream);
+    padding: 75px 20px 30px;
+    text-align: center;
+}
+
+.footer-names {
+    font-size: clamp(45px, 8vw, 75px);
+    font-weight: 500;
+}
+
+.footer-date {
+    margin-top: 10px;
+    color: var(--gold-light);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.footer-line {
+    width: 70px;
+    height: 1px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.footer-message {
+    font-size: 20px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+    color: #E5D5CA;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #A8897B;
+}
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .9s ease, transform .9s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width: 768px) {
+
+    .title h1 {
+        font-size: 42px;
+    }
+
+    .title p {
+        font-size: 15px;
+        letter-spacing: 4px;
+    }
+
+    .temple img {
+        width: 85%;
+    }
+
+    .couple img {
+        width: 90%;
+    }
+
+    .section {
+        padding: 75px 18px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    /* Couple */
+
+    #couple-section {
+        padding-top: 70px;
+        padding-bottom: 75px;
+    }
+
+    #couple-section::before,
+    #couple-section::after {
+        font-size: 48px;
+    }
+
+    #couple-section .section-heading {
+        margin-bottom: 35px;
+    }
+
+    #couple-section .section-heading p {
+        padding: 0 8px;
+        font-size: 18px;
+    }
+
+    .couple-divider {
+        margin-bottom: 40px;
+    }
+
+    .couple-layout {
+        gap: 52px;
+    }
+
+    .couple-row,
+    .couple-row.reverse {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 12px;
+    }
+
+    .couple-row:first-child .couple-photo {
+        order: 1;
+    }
+
+    .couple-row:first-child .couple-info {
+        order: 2;
+    }
+
+    .couple-row.reverse .couple-info {
+        order: 1;
+    }
+
+    .couple-row.reverse .couple-photo {
+        order: 2;
+    }
+
+    .couple-photo {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 500 / 520;
+        padding: 7px;
+        border-radius: 31% 31% 7px 7px;
+    }
+
+    .couple-photo::before {
+        inset: 4px;
+        border-radius: 30% 30% 4px 4px;
+    }
+
+    .couple-photo img {
+        border-radius: 29% 29% 3px 3px;
+        object-position: center center;
+    }
+
+    .couple-info {
+        padding: 0 4px;
+        min-width: 0;
+    }
+
+    .couple-info .person-role {
+        font-size: 18px;
+    }
+
+    .couple-info h3 {
+        font-size: clamp(38px, 12vw, 62px);
+        margin: 10px 0 20px;
+    }
+
+    .couple-info p {
+        font-size: 18px;
+    }
+
+    /* Muhurtham */
+
+    #muhurtham {
+        height: 100vh;
+        min-height: 550px;
+    }
+
+    #muhurtham .section-inner {
+        height: 100%;
+    }
+
+    .muhurtham-card {
+        width: 48%;
+        left: 1%;
+        padding: 10px 4px;
+    }
+
+    .muhurtham-ornament {
+        gap: 4px;
+        margin-bottom: 4px;
+    }
+
+    .muhurtham-ornament span {
+        font-size: 14px;
+    }
+
+    .muhurtham-card .small {
+        font-size: clamp(12px, 3.2vw, 16px);
+    }
+
+    .muhurtham-card h3 {
+        font-size: clamp(28px, 8vw, 44px);
+        margin: 4px 0 6px;
+    }
+
+    .muhurtham-card .date {
+        font-size: clamp(10px, 2.8vw, 13px);
+    }
+
+    .muhurtham-card .date::before {
+        font-size: 6px;
+        letter-spacing: 1px;
+        margin-bottom: 3px;
+    }
+
+    .muhurtham-details {
+        margin-top: 8px;
+        gap: 4px;
+    }
+
+    .detail-item span {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .detail-item strong {
+        font-size: clamp(21px, 3.2vw, 15px);
+    }
+
+    .muhurtham-clock {
+        margin-top: 6px;
+        font-size: 20px;
+    }
+
+    .muhurtham-bottom-ornament {
+        left: 3%;
+        right: 3%;
+        bottom: 12px;
+    }
+
+    /* Events */
+
+    .timeline::before {
+        left: 10px;
+    }
+
+    .event,
+    .event:nth-child(even) {
+        width: 100%;
+        left: 0;
+        text-align: left;
+        padding: 20px 15px 25px 40px;
+    }
+
+    .event:nth-child(odd) {
+        text-align: left;
+    }
+
+    .event-dot,
+    .event:nth-child(odd) .event-dot,
+    .event:nth-child(even) .event-dot {
+        left: 4px;
+        right: auto;
+    }
+
+    /* Venue */
+
+    .venue-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .venue-info {
+        padding: 40px 25px;
+    }
+
+    .venue-info h3 {
+        font-size: 36px;
+    }
+
+    .map,
+    .map iframe {
+        min-height: 300px;
+    }
+
+    /* Gallery */
+
+    .gallery-slide img {
+        height: 430px;
+    }
+
+    /* Countdown */
+
+    .countdown-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .counter-item:nth-child(2) {
+        border-right: 0;
+    }
+
+    .counter-item:nth-child(1),
+    .counter-item:nth-child(2) {
+        border-bottom: 1px solid rgba(212,180,119,.25);
+    }
+}
+
+/* =========================================================
+   PREMIUM COLOR OVERRIDE — FINAL
+   Rich wine + antique gold + ivory wedding palette
+========================================================= */
+:root {
+    --cream: #FBF7F0;
+    --cream-dark: #E9D7C8;
+    --brown: #35151F;
+    --brown-light: #6B4650;
+    --gold: #B8893C;
+    --gold-light: #E0B85C;
+    --white: #FFFDFC;
+}
+
+body {
+    background: #FBF7F0;
+    color: #35151F;
+}
+
+#couple-section {
+    background:
+        radial-gradient(circle at 12% 12%, rgba(184,137,60,.10), transparent 26%),
+        radial-gradient(circle at 88% 82%, rgba(122,35,54,.08), transparent 28%),
+        #FBF7F0;
+}
+
+#events {
+    background:
+        radial-gradient(circle at 8% 18%, rgba(184,137,60,.10), transparent 25%),
+        radial-gradient(circle at 92% 80%, rgba(122,35,54,.07), transparent 27%),
+        #FFF9F5;
+}
+
+#venue {
+    background: linear-gradient(135deg, #F0E0D5 0%, #F8EEE7 48%, #EAD5C7 100%);
+}
+
+#gallery {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(184,137,60,.08), transparent 35%),
+        #FBF7F0;
+}
+
+#countdown {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(184,137,60,.08), transparent 35%),
+        #FBF7F0;
+}
+
+.countdown-box {
+    background: rgba(38,11,23,.72);
+    border-color: rgba(224,184,92,.72);
+    box-shadow:
+        0 28px 70px rgba(20,5,12,.42),
+        inset 0 0 0 1px rgba(255,255,255,.06);
+    backdrop-filter: blur(12px);
+}
+
+.counter-item {
+    background: linear-gradient(145deg, rgba(255,248,238,.075), rgba(184,137,60,.045));
+    border-color: rgba(224,184,92,.28);
+}
+
+.counter-item:hover {
+    background: linear-gradient(145deg, rgba(255,248,238,.12), rgba(184,137,60,.075));
+    border-color: rgba(224,184,92,.70);
+}
+
+.counter-number {
+    color: #FFF8EF;
+}
+
+.gallery-slide img {
+    border-radius: 8px;
+    box-shadow: 0 20px 45px rgba(53,21,31,.16);
+}
+
+.map-button:hover,
+.gallery-btn:hover {
+    background: #8A5A18;
+}
+
+footer {
+    background: #241019;
+}
+
+
+/* =========================================================
+   VENUE FINAL — NO BOX / CLEAN TEXT ALIGNMENT
+========================================================= */
+#venue .venue-info {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+#venue .venue-info::before,
+#venue .venue-info::after {
+    display: none !important;
+}
+
+@media (min-width: 769px) {
+    #venue .venue-info {
+        width: min(560px, 58%);
+        padding: 20px 0;
+        text-align: left;
+    }
+
+    #venue .venue-info h3,
+    #venue .venue-info p,
+    #venue .venue-info .venue-note {
+        text-align: left;
+    }
+
+    #venue .venue-info .label {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    #venue .venue-info {
+        width: 100%;
+        padding: 30px 18px 24px;
+        text-align: center;
+    }
+
+    #venue .venue-info .label {
+        justify-content: center;
+    }
+
+    #venue .venue-info h3,
+    #venue .venue-info p,
+    #venue .venue-info .venue-note {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #venue .map-button {
+        align-self: center;
+    }
+}
+
+</style>
+
+<style>
+/* =========================================================
+   COUNTDOWN — PREMIUM 4 INDIVIDUAL BOXES
+   The outer container is now invisible; only the 4 cards show.
+========================================================= */
+
+#countdown {
+    background:
+        radial-gradient(circle at 50% 0%, rgba(184,137,60,.10), transparent 34%),
+        radial-gradient(circle at 15% 85%, rgba(122,35,54,.06), transparent 30%),
+        #FBF7F0;
+    color: var(--brown);
+}
+
+#countdown::before {
+    border-color: rgba(184,137,60,.10);
+}
+
+#countdown::after {
+    color: var(--gold);
+}
+
+#countdown .section-label {
+    color: #8A5A18;
+}
+
+#countdown .section-heading h2 {
+    color: #35151F;
+}
+
+#countdown .section-heading h2::after {
+    color: #8A5A18;
+}
+
+/* Remove the large outer countdown box completely */
+.countdown-box {
+    max-width: 920px;
+    margin: auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+}
+
+/* Hide decorative corners belonging to the old big box */
+.countdown-box::before,
+.countdown-box::after {
+    display: none;
+}
+
+/* Four premium individual cards */
+.counter-item {
+    min-height: 175px;
+    padding: 28px 16px;
+    border: 1px solid rgba(184,137,60,.65);
+    border-radius: 4px;
+    background:
+        linear-gradient(145deg, #4A1828 0%, #35151F 100%);
+    box-shadow:
+        0 14px 30px rgba(53,21,31,.18),
+        inset 0 1px 0 rgba(255,255,255,.08);
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.counter-item:hover {
+    transform: translateY(-6px);
+    border-color: #E0B85C;
+    background: linear-gradient(145deg, #531D2E 0%, #35151F 100%);
+    box-shadow:
+        0 20px 38px rgba(53,21,31,.24),
+        0 0 0 1px rgba(224,184,92,.12);
+}
+
+.counter-item::before {
+    background: #E0B85C;
+    box-shadow: 0 0 10px rgba(224,184,92,.25);
+}
+
+.counter-number {
+    color: #FFF9F0;
+    text-shadow: 0 4px 18px rgba(0,0,0,.22);
+}
+
+.counter-label {
+    color: #E0B85C;
+}
+
+.countdown-message {
+    color: #6B4650;
+}
+
+.countdown-message::before,
+.countdown-message::after {
+    color: #B8893C;
+}
+
+@media(max-width: 768px) {
+    .countdown-box {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .counter-item {
+        min-height: 140px;
+        padding: 22px 10px;
+    }
+}
+</style>
+
+
+<style>
+/* =========================================================
+   VENUE — FINAL PREMIUM OVERRIDE
+========================================================= */
+#venue {
+    position: relative;
+    min-height: 760px;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+    isolation: isolate;
+    background: #241019;
+    color: #fff9f0;
+}
+#venue::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+    background:
+        linear-gradient(90deg, rgba(25,9,17,.86) 0%, rgba(35,12,20,.72) 35%, rgba(35,12,20,.30) 67%, rgba(35,12,20,.16) 100%),
+        url("assets/venueimg.png") center center / cover no-repeat;
+}
+#venue::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 15% 50%, rgba(224,184,92,.14), transparent 30%),
+        linear-gradient(180deg, rgba(20,7,13,.18), transparent 45%, rgba(20,7,13,.38));
+}
+#venue .section-inner {
+    width: 100%;
+    max-width: none;
+    min-height: 760px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+#venue .section-heading { display: none; }
+#venue .venue-grid {
+    width: min(1120px, calc(100% - 60px));
+    min-height: 520px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+#venue .venue-info {
+    width: min(520px, 52%);
+    padding: 58px 62px;
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    background: rgba(36,16,25,.72);
+    border: 1px solid rgba(224,184,92,.68);
+    box-shadow: 0 28px 70px rgba(12,3,8,.34), inset 0 1px 0 rgba(255,255,255,.07);
+    backdrop-filter: blur(8px);
+}
+#venue .venue-info::before,
+#venue .venue-info::after {
+    content: "";
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border-color: #E0B85C;
+    border-style: solid;
+    pointer-events: none;
+}
+#venue .venue-info::before { top:-1px; left:-1px; border-width:1px 0 0 1px; }
+#venue .venue-info::after { right:-1px; bottom:-1px; border-width:0 1px 1px 0; }
+#venue .venue-info .label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    color: #E0B85C;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+#venue .venue-info .label::before,
+#venue .venue-info .label::after { content:"✦"; font-size:7px; }
+#venue .venue-info h3 {
+    margin: 18px 0 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px,5vw,64px);
+    font-weight: 500;
+    line-height: 1.02;
+    color: #FFF9F0;
+}
+#venue .venue-info p {
+    margin: 0;
+    max-width: 410px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(20px,2vw,24px);
+    line-height: 1.5;
+    color: #F0E2D8;
+}
+#venue .venue-note {
+    margin-top: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    line-height: 1.7;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+    color: rgba(255,249,240,.72);
+}
+#venue .map-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: fit-content;
+    margin-top: 30px;
+    padding: 14px 25px;
+    border: 1px solid #E0B85C;
+    background: #E0B85C;
+    color: #35151F;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    box-shadow: 0 12px 28px rgba(20,5,12,.25);
+    transition: transform .3s ease, background .3s ease, color .3s ease, box-shadow .3s ease;
+}
+#venue .map-button::after { content:"↗"; font-size:14px; line-height:1; }
+#venue .map-button:hover {
+    transform: translateY(-3px);
+    background: #FFF3D2;
+    color: #35151F;
+    box-shadow: 0 16px 32px rgba(20,5,12,.35);
+}
+#venue .map { display:none !important; }
+
+@media(max-width:768px) {
+    #venue { min-height:720px; }
+    #venue::before {
+        background:
+            linear-gradient(180deg, rgba(25,9,17,.38) 0%, rgba(25,9,17,.68) 38%, rgba(25,9,17,.90) 100%),
+            url("assets/venueimg.png") center center / cover no-repeat;
+    }
+    #venue .section-inner {
+        min-height:720px;
+        align-items:flex-end;
+        padding:34px 0;
+    }
+    #venue .venue-grid {
+        width:min(100% - 28px,560px);
+        min-height:auto;
+        margin:0 auto;
+    }
+    #venue .venue-info {
+        width:100%;
+        padding:42px 25px 36px;
+        text-align:center;
+        background:rgba(36,16,25,.78);
+    }
+    #venue .venue-info .label { justify-content:center; letter-spacing:3px; font-size:9px; }
+    #venue .venue-info h3 { margin:15px 0 17px; font-size:clamp(38px,11vw,52px); line-height:1.04; }
+    #venue .venue-info p { max-width:none; font-size:20px; line-height:1.45; }
+    #venue .venue-note { margin-top:14px; font-size:8px; letter-spacing:1.3px; }
+    #venue .map-button { margin-top:24px; padding:13px 21px; font-size:9px; }
+}
+</style>
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     SECTION 1 - EXISTING HERO
+===================================================== -->
+
+<div class="parallax">
+
+    <div class="sky"></div>
+
+    <div class="parallax-layer temple" id="temple">
+        <img src="assets/templebg.png" alt="Temple Background">
+    </div>
+
+    <div class="parallax-layer couple" id="couple">
+        <img src="assets/coupleimg.png" alt="Ram and Sita">
+    </div>
+
+    <div class="parallax-layer trees" id="trees">
+        <img src="assets/treesbg.png" alt="Trees Foreground">
+    </div>
+
+    <div class="title" id="title">
+        <h1>Ram & Sita</h1>
+        <p>Wedding Invitation</p>
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     SECTION 2 - BRIDE & GROOM
+===================================================== -->
+
+<section class="section" id="couple-section">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Two Souls · One Journey</div>
+            <h2>Meet The Couple</h2>
+            <div class="gold-line"></div>
+            <p>
+                With the blessings of our beloved families,
+                we begin a beautiful new chapter together.
+            </p>
+        </div>
+
+        <div class="couple-divider reveal">
+            <span>♥</span>
+        </div>
+
+        <div class="couple-layout">
+
+            <!-- Groom: photo left, details right -->
+            <div class="couple-row">
+
+                <div class="couple-photo reveal">
+                    <img src="assets/GroomImg.png" alt="Ram">
+                </div>
+
+                <div class="couple-info reveal">
+                    <div class="person-role">The Groom</div>
+                    <h3>Ram</h3>
+                    <div class="info-divider"></div>
+                    <p>
+                        Son of<br>
+                        <strong>Mr. Raghav Sharma</strong> &amp;<br>
+                        <strong>Mrs. Kausalya Sharma</strong>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Bride: details left, photo right -->
+            <div class="couple-row reverse">
+
+                <div class="couple-info reveal">
+                    <div class="person-role">The Bride</div>
+                    <h3>Sita</h3>
+                    <div class="info-divider"></div>
+                    <p>
+                        Daughter of<br>
+                        <strong>Mr. Janaka Rao</strong> &amp;<br>
+                        <strong>Mrs. Sunaina Rao</strong>
+                    </p>
+                </div>
+
+                <div class="couple-photo reveal">
+                    <img src="assets/BrideImg.png" alt="Sita">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 3 - MUHURTHAM
+===================================================== -->
+
+<section class="section" id="muhurtham">
+
+    <div class="section-inner">
+
+        <div class="muhurtham-stage">
+
+            <!-- Layer 1: Background -->
+            <img class="muhurtham-bg" src="assets/CoupleDipPosebg.png" alt="Temple Background">
+
+            <!-- Layer 2: Couple Layer -->
+            <div class="muhurtham-couple" id="muhurthamCouple" aria-hidden="true">
+                <img src="assets/CoupleDipPose (1).png" alt="Ram and Sita Dip Pose">
+            </div>
+
+            <!-- Layer 3: Pillar Layer -->
+            <div class="muhurtham-pillar" id="muhurthamPillar" aria-hidden="true">
+                <img src="assets/CoupleDipPosePillar.png" alt="Temple Pillar Overlay">
+            </div>
+
+            <div class="muhurtham-shade" aria-hidden="true"></div>
+
+            <div class="muhurtham-card">
+
+                <div class="muhurtham-top-line"></div>
+
+                <div class="small">We’re Getting</div>
+
+                <h3>Married</h3>
+
+                <div class="muhurtham-subornament">✦ ❦ ✦</div>
+
+                <div class="save-the-date">SAVE THE DATE</div>
+
+                <div class="date-stack">
+                    <span class="day-name">SUNDAY</span>
+                    <span class="day-number">15</span>
+                    <span class="month-year">NOVEMBER 2026</span>
+                </div>
+
+                <div class="section-divider"><span>•</span></div>
+
+                <div class="muhurtham-details">
+
+                    <!-- Added 'time-text' class for independent sizing -->
+                    <div class="detail-item">
+                        <span>MUHURTHAM</span>
+                        <strong class="time-text">10:30 AM</strong>
+                    </div>
+
+                    <div class="section-divider"><span>•</span></div>
+
+                    <!-- Added 'venue-text' class -->
+                    <div class="detail-item">
+                        <span>VENUE</span>
+                        <strong class="venue-text">Sri Lakshmi Convention</strong>
+                    </div>
+
+                    <div class="section-divider"><span>•</span></div>
+
+                    <!-- Added 'city-text' class -->
+                    <div class="detail-item">
+                        <span>CITY</span>
+                        <strong class="city-text">Hyderabad</strong>
+                    </div>
+
+                </div>
+
+                <div class="muhurtham-heart-icon">
+                    <span>♥</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 4 - WEDDING EVENTS
+===================================================== -->
+
+<section class="section" id="events">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">
+                Celebrate With Us
+            </div>
+
+            <h2>Wedding Events</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Join us as we celebrate every beautiful moment
+                leading to our special day.
+            </p>
+
+        </div>
+
+
+        <div class="timeline">
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Friday · 13 November
+                </div>
+
+                <h3>Haldi</h3>
+
+                <p>
+                    A joyful celebration filled with
+                    turmeric, laughter and family blessings.
+                </p>
+
+                <div class="event-time">
+                    10:00 AM · Bride's Residence
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Friday · 13 November
+                </div>
+
+                <h3>Mehendi</h3>
+
+                <p>
+                    An evening of beautiful mehendi,
+                    music, dance and celebrations.
+                </p>
+
+                <div class="event-time">
+                    6:00 PM · Garden Hall
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Saturday · 14 November
+                </div>
+
+                <h3>Sangeet</h3>
+
+                <p>
+                    An unforgettable night of performances,
+                    music and family fun.
+                </p>
+
+                <div class="event-time">
+                    7:00 PM · Grand Ballroom
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Sunday · 15 November
+                </div>
+
+                <h3>Wedding</h3>
+
+                <p>
+                    The sacred wedding ceremony where
+                    two hearts become one.
+                </p>
+
+                <div class="event-time">
+                    10:30 AM · Sri Lakshmi Convention
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Sunday · 15 November
+                </div>
+
+                <h3>Reception</h3>
+
+                <p>
+                    Dinner, blessings and a beautiful evening
+                    with everyone we love.
+                </p>
+
+                <div class="event-time">
+                    7:00 PM · Sri Lakshmi Convention
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 5 - VENUE
+===================================================== -->
+
+<section class="section" id="venue">
+
+    <div class="section-inner">
+
+        <div class="venue-grid reveal">
+
+            <div class="venue-info">
+
+                <div class="label">
+                    Wedding &amp; Reception
+                </div>
+
+                <h3>
+                    Sri Lakshmi<br>
+                    Convention
+                </h3>
+
+                <p>
+                    Road No. 12, Jubilee Hills,<br>
+                    Hyderabad, Telangana 500033
+                </p>
+
+                <div class="venue-note">
+                    A beautiful setting for our most cherished celebration.
+                </div>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Jubilee+Hills+Hyderabad"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-button">
+                    View on Google Maps
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 6 - GALLERY
+===================================================== -->
+
+<section class="section" id="gallery">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">
+                Our Memories
+            </div>
+
+            <h2>Gallery</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                A few beautiful moments from our journey together.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-wrap reveal">
+
+            <div class="gallery-track" id="galleryTrack">
+
+                <div class="gallery-slide">
+                    <img src="assets/hinducouple1.png" alt="Ram and Sita">
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="assets/hinducouple2.png" alt="Wedding Memories">
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="assets/hinucouple3.png" alt="Couple Memories">
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="assets/hinducouple4.png" alt="Wedding Celebration">
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="gallery-nav">
+
+            <button class="gallery-btn" id="prevBtn">
+                ←
+            </button>
+
+            <button class="gallery-btn" id="nextBtn">
+                →
+            </button>
+
+        </div>
+
+
+        <div class="gallery-dots" id="galleryDots"></div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 7 - COUNTDOWN
+===================================================== -->
+
+<section class="section" id="countdown">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Counting Every Moment</div>
+            <h2>Until We Say "I Do"</h2>
+        </div>
+
+        <div class="countdown-box reveal">
+
+            <div class="counter-item">
+                <div class="counter-number" id="days">00</div>
+                <div class="counter-label">Days</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="hours">00</div>
+                <div class="counter-label">Hours</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="minutes">00</div>
+                <div class="counter-label">Minutes</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="seconds">00</div>
+                <div class="counter-label">Seconds</div>
+            </div>
+
+        </div>
+
+        <div class="countdown-message reveal">
+            We can't wait to celebrate with you.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 8 - FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="footer-names">
+        Ram & Sita
+    </div>
+
+    <div class="footer-date">
+        15 · 11 · 2026
+    </div>
+
+    <div class="footer-line"></div>
+
+    <div class="footer-message">
+        Your presence, love and blessings will make
+        our wedding celebration even more special.
+    </div>
+
+    <div class="footer-bottom">
+        MADE WITH LOVE · RAM & SITA · 2026
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+/* =========================================================
+   EXISTING PARALLAX
+========================================================= */
+
+const temple = document.getElementById("temple");
+const couple = document.getElementById("couple");
+const trees = document.getElementById("trees");
+const title = document.getElementById("title");
+
+let target = 0;
+let current = 0;
+
+window.addEventListener("scroll", () => {
+    target = window.scrollY;
+}, { passive: true });
+
+function render() {
+
+    current += (target - current) * 0.08;
+
+    trees.style.transform =
+        `translate3d(0, ${current * 0.75}px, 0)`;
+
+    title.style.transform =
+        `translate3d(-50%, ${current * 0.55}px, 0)`;
+
+    couple.style.transform =
+        `translate3d(-50%, ${current * 0.45}px, 0)`;
+
+    temple.style.transform =
+        `translate3d(-50%, ${current * 0.25}px, 0)`;
+
+    requestAnimationFrame(render);
+}
+
+render();
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
+const revealObserver =
+    new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
+
+
+/* =========================================================
+   SECTION 3 PARALLAX (UPDATED)
+========================================================= */
+
+const muhurthamSection = document.getElementById("muhurtham");
+const muhurthamCouple = document.getElementById("muhurthamCouple");
+const muhurthamPillar = document.getElementById("muhurthamPillar");
+const muhurthamBg = document.querySelector(".muhurtham-bg");
+
+let muhurthamScrollTarget = 0;
+
+function clamp(value, min, max) {
+    return Math.min(Math.max(value, min), max);
+}
+
+function updateMuhurthamParallax() {
+
+    if (!muhurthamSection) return;
+
+    const rect = muhurthamSection.getBoundingClientRect();
+    const viewportHeight = window.innerHeight;
+
+    const start = viewportHeight * 0.85;
+    const end = viewportHeight * 0.20;
+
+    const progress = clamp(
+        (start - rect.top) / (start - end),
+        0,
+        1
+    );
+
+    muhurthamScrollTarget += (progress - muhurthamScrollTarget) * 0.12;
+
+    const p = muhurthamScrollTarget;
+
+    /* Slide couple in horizontally from right (80%) to rest exactly at 0% */
+    const coupleX = (1 - p) * 80;
+
+    muhurthamCouple.style.transform = `translate3d(${coupleX}%, 0, 0)`;
+    muhurthamCouple.style.opacity = String(clamp(p * 2.5, 0, 1));
+
+    /* Slight background depth shift */
+    const bgY = -8 * p;
+    muhurthamBg.style.transform = `translate3d(0, ${bgY}px, 0)`;
+}
+
+function muhurthamParallaxLoop() {
+    updateMuhurthamParallax();
+    requestAnimationFrame(muhurthamParallaxLoop);
+}
+
+muhurthamParallaxLoop();
+
+
+/* =========================================================
+   GALLERY CAROUSEL
+========================================================= */
+
+const galleryTrack =
+    document.getElementById("galleryTrack");
+
+const slides =
+    document.querySelectorAll(".gallery-slide");
+
+const prevBtn =
+    document.getElementById("prevBtn");
+
+const nextBtn =
+    document.getElementById("nextBtn");
+
+const galleryDots =
+    document.getElementById("galleryDots");
+
+let currentSlide = 0;
+
+
+slides.forEach((slide, index) => {
+
+    const dot =
+        document.createElement("div");
+
+    dot.className =
+        "gallery-dot";
+
+    if (index === 0) {
+        dot.classList.add("active");
+    }
+
+    dot.addEventListener("click", () => {
+        currentSlide = index;
+        updateGallery();
+    });
+
+    galleryDots.appendChild(dot);
+
+});
+
+
+function updateGallery() {
+
+    galleryTrack.style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+
+    document
+        .querySelectorAll(".gallery-dot")
+        .forEach((dot, index) => {
+
+            dot.classList.toggle(
+                "active",
+                index === currentSlide
+            );
+
+        });
+
+}
+
+
+nextBtn.addEventListener("click", () => {
+
+    currentSlide++;
+
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    updateGallery();
+
+});
+
+
+prevBtn.addEventListener("click", () => {
+
+    currentSlide--;
+
+    if (currentSlide < 0) {
+        currentSlide = slides.length - 1;
+    }
+
+    updateGallery();
+
+});
+
+
+setInterval(() => {
+
+    currentSlide++;
+
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    updateGallery();
+
+}, 5000);
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+const weddingDate =
+    new Date("November 15, 2026 10:30:00").getTime();
+
+
+function updateCountdown() {
+
+    const now =
+        new Date().getTime();
+
+    const difference =
+        weddingDate - now;
+
+
+    if (difference <= 0) {
+
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+
+        return;
+    }
+
+
+    const days =
+        Math.floor(
+            difference /
+            (1000 * 60 * 60 * 24)
+        );
+
+
+    const hours =
+        Math.floor(
+            (difference /
+            (1000 * 60 * 60)) % 24
+        );
+
+
+    const minutes =
+        Math.floor(
+            (difference /
+            (1000 * 60)) % 60
+        );
+
+
+    const seconds =
+        Math.floor(
+            (difference / 1000) % 60
+        );
+
+
+    document.getElementById("days")
+        .textContent =
+        String(days).padStart(2, "0");
+
+
+    document.getElementById("hours")
+        .textContent =
+        String(hours).padStart(2, "0");
+
+
+    document.getElementById("minutes")
+        .textContent =
+        String(minutes).padStart(2, "0");
+
+
+    document.getElementById("seconds")
+        .textContent =
+        String(seconds).padStart(2, "0");
+
+}
+
+updateCountdown();
+
+setInterval(updateCountdown, 1000);
+
+</script>
+
+</body>
+</html>
